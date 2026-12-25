@@ -1,0 +1,7 @@
+{
+  "versionCode": 41,
+  "versionName": "1.0.41",
+  "notes": "Usa containsKey en mapas concurrentes del lector de PDF\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01SQG9GJ1w4EiN8xEQsUU2nv",
+  "sha": "b0e5cd5487a60ac11365831f25ec546731dae25c",
+  "apk": "https://raw.githubusercontent.com/emmanuelquintana/epub-fold-releases/main/EpubFold.apk"
+}
